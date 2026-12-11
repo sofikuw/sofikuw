@@ -1,10 +1,21 @@
 # Hi there, I'm Sofikkk 👋
 
-## bout Me
+## About Me
 
-I'm an explorer and dedicated knowledge seeker — constantly chasing random, fascinating ideas, even when they have absolutely no practical use.And that's the whole point.
+I'm an explorer and dedicated knowledge seeker — constantly chasing random, fascinating ideas, even when they have absolutely no practical use. And that's the whole point.
 
 I treat the web like an open world: no main quest, just an endless map of interesting things worth knowing.
+
+## Works
+
+A few of my projects now live under [Peakism](https://github.com/peakism-co), the independent org I run:
+
+- **[Reve](https://github.com/peakism-co/Reve)** — a GitHub-backed file manager and media browser, for the web and Flutter.
+- **[MOSS](https://github.com/peakism-co/MOSS)** — custom Samsung boot splash and pre-boot images.
+- **[commit](https://github.com/peakism-co/commit)** — commit a whole folder to GitHub as a zip, from the browser.
+- **[Apex-Cleaner](https://github.com/peakism-co/Apex-Cleaner)** — removes corrupted `/data/apex/active` entries at boot.
+
+See the rest at [github.com/peakism-co](https://github.com/peakism-co).
 
 ## What I'm Up To
 
